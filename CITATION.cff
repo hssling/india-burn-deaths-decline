@@ -11,3 +11,11 @@ license: MIT
 version: "1.0.0"
 date-released: "2026-12-31"
 keywords: [burns, mortality, women, India, death certificates, police records, data quality]
+doi: "10.5281/zenodo.25840868"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25840868"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25840869"
+    description: "Version 1.0.0"

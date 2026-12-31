@@ -1,5 +1,9 @@
 # Burn deaths among women in India, 2016-2024: police records and death certificates
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840868.svg)](https://doi.org/10.5281/zenodo.25840868)
+
+Version 1.0.0: https://doi.org/10.5281/zenodo.25840869
+
 Data and code for the manuscript "Is the fall in burn deaths among Indian women real? Police records and death certificates by age, 2016-2024" (H S Siddalingaiah), under review. The study asks whether the steep fall in recorded burn deaths is real or reflects poorer recording.
 
 ## Data (`data/`)
