@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+paper/fig/
+paper/submission_Burns/

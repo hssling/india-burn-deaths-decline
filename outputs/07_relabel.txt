@@ -1,0 +1,5 @@
+2014-2024: fall 14176 (79%), changes {'a_unknown': 771, 'a_misc': -4300, 'a_expl': -285, 'a_elec': 1000}; pre-set bound 5%, wider bound 12%
+2016-2024: fall 11966 (76%), changes {'a_unknown': -740, 'a_misc': -5191, 'a_expl': -265, 'a_elec': 702, 'dowry': -1817}; pre-set bound 0%, wider bound 6%
+2016-2019: fall 6549 (41%), changes {'a_unknown': -1169, 'a_misc': -1298, 'a_expl': -118, 'a_elec': 346, 'dowry': -466}; pre-set bound 0%, wider bound 5%
+2014 2024 state-by-state harsh bound 17 %; top {'MH': 1976, 'OD': 192, 'HR': 162, 'PB': 28, 'DN': 15}
+2016 2024 state-by-state harsh bound 2 %; top {'HR': 129, 'OD': 73, 'BR': 17, 'PY': 15, 'DN': 12}

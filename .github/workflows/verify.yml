@@ -1,0 +1,22 @@
+name: reproduce-and-verify
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Re-run results must match the committed ones
+        run: |
+          check() { python "src/$1.py" | tr -d '\r' | diff - <(tr -d '\r' < "outputs/$2.txt") && echo "$1 matches"; }
+          set -e -o pipefail
+          check 04_tests 04_tests
+          check 07_relabel_bound 07_relabel
+          check 10_score 10_simulation_score
+          check 14_long 14_long
+      - run: python paper/figs.py
+      - run: python verify.py

@@ -1,0 +1,10 @@
+M base real [-76.4, -48.7, 9.2] police [-59.9, -50.5, -38.6] cert [-62.6, -49.8, -31.4] D [-0.51, -0.15, 0.22] go False P(real fall > half) 0.841 div 0 between-chain sd/sd 0.08
+  raw police -60.1% noise police [0.29, 0.33, 0.38] certificates [0.34, 0.39, 0.45]
+   police yearly totals inside 95%: 9/9; cells inside 95%: 96%
+     real      [10290, 7707, 7643, 6884, 6077, 6072, 5226, 4872, 4110]
+     predicted [9674, 8027, 7510, 7457, 5926, 5594, 5357, 4920, 4794]
+     largest misses [('OD', 2024, 265, 847), ('OD', 2021, 1193, 694), ('OD', 2016, 175, 636), ('TG', 2016, 746, 316), ('MH', 2016, 1634, 1289)]
+   certificates yearly totals inside 95%: 9/9; cells inside 95%: 100%
+     real      [4931, 5746, 4452, 4827, 3473, 2400, 2938, 2433, 2588]
+     predicted [5247, 5151, 4409, 5257, 3495, 2737, 2902, 2546, 2515]
+     largest misses [('TN', 2019, 272, 620), ('MH', 2017, 1234, 889), ('KA', 2020, 885, 540), ('TN', 2017, 862, 546), ('TN', 2016, 255, 558)]

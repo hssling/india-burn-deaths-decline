@@ -1,0 +1,9 @@
+A refitted with twice the draws: {217: (1.009, 478)}
+A: covered 38/40, flagged 17/40, mean error +0.007 (sd 0.321), mean width 1.18, max rhat 1.015, min ess 336, divergences 39 -> PASS
+B: covered 40/40, flagged 0/40, mean error -0.033 (sd 0.075), mean width 1.18, max rhat 1.013, min ess 286, divergences 41 -> PASS
+C: covered 0/40, flagged 40/40, mean error -0.830 (sd 0.088), mean width 1.17, max rhat 1.020, min ess 398, divergences 101 -> PASS
+D: covered 40/40, flagged 22/40, mean error -0.014 (sd 0.231), mean width 1.17, max rhat 1.022, min ess 313, divergences 87 -> PASS
+E refitted with twice the draws: {228: (1.007, 547)}
+E: covered 0/40, flagged 1/40, mean error -1.069 (sd 0.090), mean width 1.17, max rhat 1.018, min ess 219, divergences 34 -> no pass mark
+data sets breaking the convergence rule: none
+A, B and C all pass: True | D passes: True

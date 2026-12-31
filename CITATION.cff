@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Burn deaths among women in India, 2016-2024: police records and death certificates (data and code)"
+authors:
+  - family-names: "Siddalingaiah"
+    given-names: "H S"
+    orcid: "https://orcid.org/0000-0002-4771-8285"
+    affiliation: "Department of Community Medicine, Shridevi Institute of Medical Sciences and Research Hospital, Tumakuru, India"
+repository-code: "https://github.com/hssling/india-burn-deaths-decline"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-31"
+keywords: [burns, mortality, women, India, death certificates, police records, data quality]

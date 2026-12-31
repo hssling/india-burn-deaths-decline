@@ -1,0 +1,2 @@
+F drift real [-88.1, -70.3, -30.7] police [-78.0, -74.3, -69.9] cert [-79.9, -73.1, -62.1] D [-0.57, -0.22, 0.11] go False P(real fall > half) 0.955 div 0 between-chain sd/sd 0.05
+  raw police -75.7% noise police [0.18, 0.21, 0.25] certificates [0.36, 0.4, 0.45]

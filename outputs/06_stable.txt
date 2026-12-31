@@ -1,0 +1,8 @@
+zero cells: [('AS', 'F', 2016), ('AS', 'M', 2016), ('JH', 'F', 2018), ('JH', 'F', 2019), ('JH', 'M', 2017), ('JH', 'M', 2018), ('JH', 'M', 2019), ('MH', 'F', 2018), ('MH', 'M', 2018), ('UP', 'F', 2020), ('UP', 'F', 2021), ('UP', 'M', 2020), ('UP', 'M', 2021), ('WB', 'F', 2016), ('WB', 'F', 2017), ('WB', 'F', 2018), ('WB', 'F', 2019), ('WB', 'F', 2020), ('WB', 'F', 2021), ('WB', 'F', 2022), ('WB', 'F', 2023), ('WB', 'M', 2016), ('WB', 'M', 2017), ('WB', 'M', 2018), ('WB', 'M', 2019), ('WB', 'M', 2020), ('WB', 'M', 2021), ('WB', 'M', 2022), ('WB', 'M', 2023)]
+dropped ['AS', 'JH', 'MH', 'UP', 'WB']
+all states                  F police -76% cert -69% cert injuries -3% burns share 32.5->10.5%
+all states                  M police -60% cert -48% cert injuries +29% burns share 10.4->4.2%
+without false-zero states   F police -76% cert -76% cert injuries -26% burns share 33.8->11.1%
+without false-zero states   M police -60% cert -53% cert injuries +9% burns share 10.1->4.4%
+and without KA,DL           F police -76% cert -72% cert injuries -11% burns share 30.3->9.4%
+and without KA,DL           M police -60% cert -50% cert injuries +37% burns share 9.4->3.4%

@@ -1,0 +1,2 @@
+F drop real [-84.5, -71.0, -46.0] police [-78.4, -73.7, -67.9] cert [-82.3, -75.8, -65.3] D [-0.6, -0.27, 0.05] go True P(real fall > half) 0.992 div 0 between-chain sd/sd 0.06
+  raw police -75.6% noise police [0.2, 0.24, 0.28] certificates [0.34, 0.39, 0.45]

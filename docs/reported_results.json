@@ -1,0 +1,415 @@
+{
+ "note": "Statements and table cells copied from the manuscript as submitted to a journal on 31 December 2026. verify.py recomputes each one from data/ and outputs/.",
+ "statements": [
+  "fell from 15,812 in 2016 to 3,846 in 2024 (−76%",
+  "fell from 15,812 to 3,846 in police records",
+  "fell from 7,565 to 2,380 (−69%), or by 76% without",
+  "from 7,565 to 2,380 in certificates",
+  "1.5 burn deaths in women for each one in men in 2016, and 0.9 in 2024",
+  "32% of certified injury deaths in women in 2016 and 11% in 2024",
+  "fell from 5,454 to 978, while suicides by hanging rose from 17,516 to 27,421",
+  "rose from 36,092 to 41,932",
+  "at most 6% of the fall",
+  "fall was 41% in police records but 20% in certificates",
+  "limits were 5% and 12%",
+  "estimated real fall was 71% (95% interval 46% to 84%)",
+  "lost 59% (54% to 64%)",
+  "estimated fall was 49% with an interval from a 76% fall to a 9% rise",
+  "(police −41%, certificates −20%)",
+  "allowed (31% to 88%)",
+  "widened to 31% to 88%",
+  "fell by 85% at ages 18–29 and by 34% at 60 and over",
+  "fell by 85% at ages 15–34 and by 30% at 55 and over",
+  "fallen by 77% at ages 18–29 in police records and by 78% at ages 15–34",
+  "risen by 82%, as electrocution did, the fall at ages 18–29 would still have been 58%",
+  "between −7% and +5%",
+  "for 56% of certified burn deaths in women in 2016 and 28% in 2024",
+  "rose from 13% to 37%",
+  "656 burn deaths among women aged 15–34",
+  "changed by +1% in women aged 15–34 and +38% at 55 and over",
+  "accounted for 45% of certified injury deaths in women aged 15–34 in 2016 and 11% in 2024",
+  "estimated real fall was 63% and the rule was not met",
+  "falls of 40% in police records and 17% in certificates"
+ ],
+ "tables": [
+  [
+   [
+    "Source and cause",
+    "Women 2016",
+    "Women 2024",
+    "Change",
+    "Men 2016",
+    "Men 2024",
+    "Change"
+   ],
+   [
+    "Police: all burns",
+    "15,812",
+    "3,846",
+    "−76%",
+    "10,290",
+    "4,110",
+    "−60%"
+   ],
+   [
+    "Accidental fire",
+    "10,358",
+    "2,868",
+    "−72%",
+    "6,539",
+    "3,020",
+    "−54%"
+   ],
+   [
+    "Suicide by fire",
+    "5,454",
+    "978",
+    "−82%",
+    "3,751",
+    "1,090",
+    "−71%"
+   ],
+   [
+    "Police: drowning",
+    "6,425",
+    "7,755",
+    "+21%",
+    "23,296",
+    "32,288",
+    "+39%"
+   ],
+   [
+    "Police: falls",
+    "2,836",
+    "4,026",
+    "+42%",
+    "14,442",
+    "22,409",
+    "+55%"
+   ],
+   [
+    "Police: electrocution",
+    "1,674",
+    "2,376",
+    "+42%",
+    "9,452",
+    "13,485",
+    "+43%"
+   ],
+   [
+    "Police: suicide by hanging",
+    "17,516",
+    "27,421",
+    "+57%",
+    "42,970",
+    "78,908",
+    "+84%"
+   ],
+   [
+    "Certificates: burns",
+    "7,565",
+    "2,380",
+    "−69%",
+    "4,931",
+    "2,588",
+    "−48%"
+   ],
+   [
+    "Certificates: all other injuries",
+    "15,730",
+    "20,220",
+    "+29%",
+    "42,405",
+    "58,623",
+    "+38%"
+   ]
+  ],
+  [
+   [
+    "Analysis",
+    "Police records (modelled)",
+    "Death certificates (modelled)",
+    "Estimated real change",
+    "Probability",
+    "Rule met"
+   ],
+   [
+    "Women, main analysis",
+    "−74% (−78% to −70%)",
+    "−73% (−80% to −62%)",
+    "−71% (−84% to −46%)",
+    "0.993",
+    "Yes"
+   ],
+   [
+    "Drifts unrelated",
+    "−74% (−78% to −70%)",
+    "−73% (−80% to −62%)",
+    "−72% (−84% to −52%)",
+    "0.997",
+    "Yes"
+   ],
+   [
+    "Drifts closely related (0.9)",
+    "−74% (−78% to −70%)",
+    "−73% (−80% to −64%)",
+    "−67% (−81% to −40%)",
+    "0.983",
+    "Yes"
+   ],
+   [
+    "Without five false-zero states",
+    "−74% (−78% to −68%)",
+    "−76% (−82% to −65%)",
+    "−71% (−84% to −46%)",
+    "0.992",
+    "Yes"
+   ],
+   [
+    "Drift 1.5 times larger",
+    "−74% (−78% to −70%)",
+    "−73% (−80% to −62%)",
+    "−70% (−88% to −31%)",
+    "0.955",
+    "No"
+   ],
+   [
+    "Men, main analysis",
+    "−50% (−60% to −38%)",
+    "−50% (−62% to −32%)",
+    "−49% (−76% to +9%)",
+    "0.842",
+    "No"
+   ]
+  ],
+  [
+   [
+    "Source and age (years)",
+    "Deaths 2016",
+    "Deaths 2024",
+    "Rate 2016",
+    "Rate 2024",
+    "Change in rate",
+    "Change in rate if recording fell as in the oldest group"
+   ],
+   [
+    "Police, accidental fire",
+    "Police, accidental fire",
+    "Police, accidental fire",
+    "Police, accidental fire",
+    "Police, accidental fire",
+    "Police, accidental fire",
+    "Police, accidental fire"
+   ],
+   [
+    "Under 14",
+    "455",
+    "189",
+    "0.29",
+    "0.13",
+    "−56%",
+    "−33%"
+   ],
+   [
+    "14–17",
+    "907",
+    "103",
+    "1.87",
+    "0.23",
+    "−88%",
+    "−82%"
+   ],
+   [
+    "18–29",
+    "3,735",
+    "588",
+    "2.75",
+    "0.41",
+    "−85%",
+    "−77%"
+   ],
+   [
+    "30–44",
+    "3,182",
+    "661",
+    "2.35",
+    "0.43",
+    "−82%",
+    "−72%"
+   ],
+   [
+    "45–59",
+    "1,146",
+    "529",
+    "1.29",
+    "0.47",
+    "−63%",
+    "−44%"
+   ],
+   [
+    "60 and over",
+    "933",
+    "798",
+    "1.52",
+    "1.00",
+    "−34%",
+    "0% (by assumption)"
+   ],
+   [
+    "Certificates, burns",
+    "Certificates, burns",
+    "Certificates, burns",
+    "Certificates, burns",
+    "Certificates, burns",
+    "Certificates, burns",
+    "Certificates, burns"
+   ],
+   [
+    "Under 15",
+    "493",
+    "228",
+    "0.29",
+    "0.14",
+    "−51%",
+    "−29%"
+   ],
+   [
+    "15–34",
+    "4,135",
+    "656",
+    "1.86",
+    "0.28",
+    "−85%",
+    "−78%"
+   ],
+   [
+    "35–54",
+    "1,825",
+    "612",
+    "1.21",
+    "0.34",
+    "−72%",
+    "−59%"
+   ],
+   [
+    "55 and over",
+    "961",
+    "879",
+    "1.13",
+    "0.79",
+    "−30%",
+    "0% (by assumption)"
+   ]
+  ]
+ ],
+ "table_A3": [
+  [
+   "Year",
+   "Women: police, accident",
+   "Women: police, suicide",
+   "Women: certificates",
+   "Men: police, accident",
+   "Men: police, suicide",
+   "Men: certificates"
+  ],
+  [
+   "2014",
+   "12,446",
+   "5,576",
+   "",
+   "7,062",
+   "3,545",
+   ""
+  ],
+  [
+   "2015",
+   "10,925",
+   "5,832",
+   "",
+   "6,775",
+   "3,723",
+   ""
+  ],
+  [
+   "2016",
+   "10,358",
+   "5,454",
+   "7,565",
+   "6,539",
+   "3,751",
+   "4,931"
+  ],
+  [
+   "2017",
+   "7,879",
+   "4,431",
+   "7,175",
+   "5,280",
+   "2,427",
+   "5,746"
+  ],
+  [
+   "2018",
+   "7,244",
+   "3,809",
+   "6,430",
+   "5,503",
+   "2,140",
+   "4,452"
+  ],
+  [
+   "2019",
+   "5,968",
+   "3,295",
+   "6,019",
+   "4,947",
+   "1,937",
+   "4,827"
+  ],
+  [
+   "2020",
+   "4,954",
+   "2,679",
+   "3,215",
+   "4,156",
+   "1,921",
+   "3,473"
+  ],
+  [
+   "2021",
+   "4,033",
+   "2,435",
+   "2,716",
+   "4,315",
+   "1,757",
+   "2,400"
+  ],
+  [
+   "2022",
+   "3,605",
+   "1,745",
+   "3,243",
+   "3,830",
+   "1,396",
+   "2,938"
+  ],
+  [
+   "2023",
+   "3,310",
+   "1,299",
+   "2,675",
+   "3,580",
+   "1,292",
+   "2,433"
+  ],
+  [
+   "2024",
+   "2,868",
+   "978",
+   "2,380",
+   "3,020",
+   "1,090",
+   "2,588"
+  ]
+ ]
+}
